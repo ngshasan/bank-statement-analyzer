@@ -1,0 +1,5 @@
+{
+  "name": "Bank Statement OCR & Analyzer",
+  "description": "A powerful tool using Gemini 3 Pro to extract, categorize, and format bank transactions from PDF statements or images into clean CSV data.",
+  "requestFramePermissions": []
+}
